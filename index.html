@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Rama. Casa y objetos. Objetos para vivir mejor.">
+  <title>rama. | Casa & objetos</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <button class="mobile-menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#" aria-label="Rama, inicio">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 48 48" role="img">
+            <path d="M23.5 36V17.5M23.5 27c-7.2-.8-11-5.1-11-11.1 6.6.2 10.8 3.5 11 11.1Zm.2-5.2c.4-7 4.8-11.1 11.2-11.4.1 6.8-3.8 11-11.2 11.4Z"/>
+          </svg>
+        </span>
+        <span class="brand-copy">
+          <span class="brand-name">rama.</span>
+          <span class="brand-subtitle">Casa &amp; objetos</span>
+        </span>
+      </a>
+
+      <nav class="side-navigation" aria-label="Navegación principal">
+        <p class="nav-heading">Explorar</p>
+        <div class="nav-group">
+          <button class="nav-item is-active" data-label="Inicio" aria-current="page">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3.5 10.5 8.5-7 8.5 7v10h-6v-6h-5v6h-6z"/></svg>
+            <span>Inicio</span>
+          </button>
+          <button class="nav-item" data-label="Novedades">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 2.2 7.8L22 12l-7.8 2.2L12 22l-2.2-7.8L2 12l7.8-2.2z"/></svg>
+            <span>Novedades</span>
+          </button>
+          <button class="nav-item" data-label="Todos los productos">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg>
+            <span>Todos los productos</span>
+          </button>
+        </div>
+
+        <p class="nav-heading category-heading">Categorías</p>
+        <div class="nav-group">
+          <button class="nav-item" data-label="Sala">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10h16v8H4zM6 10V7h12v3M3 18v2m18-2v2"/></svg>
+            <span>Sala</span>
+          </button>
+          <button class="nav-item" data-label="Dormitorio">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11h18v8H3zM3 15h18M5 11V7h5v4m1 0V9h7v2M4 19v2m16-2v2"/></svg>
+            <span>Dormitorio</span>
+          </button>
+          <button class="nav-item" data-label="Iluminación">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3h8l3 9H5zM12 12v7m-3 2h6"/></svg>
+            <span>Iluminación</span>
+          </button>
+          <button class="nav-item" data-label="Decoración">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 3h4v4l3.5 6.2A5 5 0 0 1 13.2 21h-2.4a5 5 0 0 1-4.3-7.8L10 7zM9 10h6"/></svg>
+            <span>Decoración</span>
+          </button>
+        </div>
+      </nav>
+
+      <a class="help-link" href="mailto:hola@rama.com">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.7 9a2.4 2.4 0 1 1 4.2 1.6c-1.1 1.1-1.9 1.4-1.9 3m0 3h.01"/></svg>
+        <span>Ayuda</span>
+      </a>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <div class="breadcrumbs"><span>Tienda</span><span class="slash">/</span><strong id="currentPage">Inicio</strong></div>
+        <p class="topbar-message">Objetos para vivir mejor</p>
+      </header>
+
+      <section class="content">
+        <section class="hero" aria-labelledby="heroTitle">
+          <div class="hero-copy">
+            <p class="eyebrow">Colección casa</p>
+            <h1 id="heroTitle">Haz espacio<br>para lo<br>esencial.</h1>
+            <p class="hero-description">Texturas naturales y formas sencillas para<br class="desktop-break"> disfrutar más de tu casa.</p>
+            <a class="primary-button" href="#coleccion" id="exploreButton">
+              <span>Explorar colección</span>
+              <span class="external-icon" aria-hidden="true">↗</span>
+            </a>
+          </div>
+          <div class="hero-art" role="img" aria-label="Ilustración de una planta en un jarrón de cerámica">
+            <img src="assets/vase-illustration.svg" alt="">
+          </div>
+        </section>
+        <div class="toast" id="toast" role="status" aria-live="polite"></div>
+      </section>
+    </main>
+  </div>
+  <script src="js/script.js"></script>
+</body>
+</html>
